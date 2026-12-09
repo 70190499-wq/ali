@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="900" viewBox="0 0 700 900" role="img" aria-labelledby="title-27 desc-27">
+  <title id="title-27">Handwoven Cashmere-Blend Shawl</title>
+  <desc id="desc-27">Original ALYN studio illustration of Handwoven Cashmere-Blend Shawl.</desc>
+  <defs>
+    <linearGradient id="backdrop-27" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/>
+      <stop offset=".58" stop-color="#eee9e0"/>
+      <stop offset="1" stop-color="#e6dfd3"/>
+    </linearGradient>
+    <linearGradient id="cloth-27" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a5660"/>
+      <stop offset=".48" stop-color="#6a5660"/>
+      <stop offset=".52" stop-color="#6a5660"/>
+      <stop offset="1" stop-color="#6a5660"/>
+    </linearGradient>
+    <linearGradient id="spot-27" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow-27" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <pattern id="grain-27" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H9 M0 7 H9" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="700" height="900" fill="url(#backdrop-27)"/>
+  <path d="M67 0 H515 Q629 118 629 300 V900 H68 Z" fill="url(#spot-27)" opacity=".52"/>
+  <circle cx="542" cy="180" r="106" fill="#d2b37a" opacity=".13"/>
+  <path d="M518 0 H700 V900 H590 Q652 605 590 342 Q548 157 518 0 Z" fill="#6a5660" opacity=".055"/>
+  <circle cx="108" cy="660" r="128" fill="#d2b37a" opacity=".065"/>
+  <path d="M64 751 H636" stroke="#d7cdbd" stroke-width="2"/>
+  <path d="M70 754 H630" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+  <ellipse cx="350" cy="739" rx="218" ry="25" fill="#51483e" opacity=".15" filter="url(#shadow-27)"/>
+  <g>
+          <path d="M176 232 L508 208 L548 654 L215 690 Z" fill="url(#cloth-27)" stroke="#fff9ef" stroke-opacity=".7" stroke-width="3"/>
+          <path d="M194 257 L516 234 M209 629 L531 597" stroke="#d2b37a" stroke-width="9"/>
+          <path d="M220 273 L503 251 M231 612 L522 581" stroke="#f6eee0" stroke-width="2" opacity=".8"/>
+          <path d="M220 685 L207 724 M251 682 L239 722 M282 679 L270 718 M313 676 L301 715 M344 673 L333 712 M375 670 L364 709 M406 667 L395 706 M437 664 L426 703 M468 661 L457 700 M499 658 L488 697"
+                stroke="#d2b37a" stroke-width="4" stroke-linecap="round"/>
+          <path d="M210 296 L495 275 M218 329 L499 308 M226 362 L502 341 M234 395 L505 374"
+                stroke="#d2b37a" stroke-width="2" opacity=".48"/>
+        </g>
+  <rect x="0" y="0" width="700" height="900" fill="url(#grain-27)" opacity=".45"/>
+  <text x="44" y="57" fill="#6f5b41" font-family="Georgia,serif" font-size="15" letter-spacing="4">ALYN  /  STUDIO</text>
+  <text x="656" y="57" text-anchor="end" fill="#897c69" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">NO. 27</text>
+  <text x="350" y="824" text-anchor="middle" fill="#332e28" font-family="Georgia,serif" font-size="17" letter-spacing="1">Handwoven Cashmere-Blend Shawl</text>
+  <text x="350" y="851" text-anchor="middle" fill="#8c6d46" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CRAFTED FOR EVERY DAY</text>
+</svg>

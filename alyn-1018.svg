@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="900" viewBox="0 0 700 900" role="img" aria-labelledby="title-18 desc-18">
+  <title id="title-18">Sand Relaxed Twill Cargo Trousers</title>
+  <desc id="desc-18">Original ALYN studio illustration of Sand Relaxed Twill Cargo Trousers.</desc>
+  <defs>
+    <linearGradient id="backdrop-18" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/>
+      <stop offset=".58" stop-color="#eee9e0"/>
+      <stop offset="1" stop-color="#e6dfd3"/>
+    </linearGradient>
+    <linearGradient id="cloth-18" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#526447"/>
+      <stop offset=".48" stop-color="#526447"/>
+      <stop offset=".52" stop-color="#526447"/>
+      <stop offset="1" stop-color="#526447"/>
+    </linearGradient>
+    <linearGradient id="spot-18" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow-18" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <pattern id="grain-18" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H9 M0 7 H9" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="700" height="900" fill="url(#backdrop-18)"/>
+  <path d="M67 0 H515 Q629 118 629 300 V900 H68 Z" fill="url(#spot-18)" opacity=".52"/>
+  <circle cx="542" cy="180" r="106" fill="#d5bc79" opacity=".13"/>
+  <path d="M518 0 H700 V900 H590 Q652 605 590 342 Q548 157 518 0 Z" fill="#526447" opacity=".055"/>
+  <circle cx="108" cy="660" r="128" fill="#d5bc79" opacity=".065"/>
+  <path d="M64 751 H636" stroke="#d7cdbd" stroke-width="2"/>
+  <path d="M70 754 H630" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+  <ellipse cx="350" cy="739" rx="218" ry="25" fill="#51483e" opacity=".15" filter="url(#shadow-18)"/>
+  <g>
+          <path d="M242 222 L458 222 L444 416 L415 696 L351 696 L340 430
+                   L328 696 L264 696 L235 416 Z" fill="url(#cloth-18)" stroke="#fff9ef" stroke-opacity=".52" stroke-width="2"/>
+          <path d="M236 263 L455 263 L450 305 L239 305 Z" fill="#d5bc79" opacity=".88"/>
+          <path d="M350 305 L350 428" stroke="#d5bc79" stroke-width="3" opacity=".8"/>
+          <path d="M264 320 L281 402 M435 320 L419 402 M270 612 L320 612 M381 612 L429 612" fill="none" stroke="#d5bc79" stroke-width="2" opacity=".6"/>
+          <path d='M244 390 L290 390 L290 458 L244 458 Z M410 390 L456 390 L456 458 L410 458 Z' fill='#d5bc79' opacity='.7' stroke='#d5bc79' stroke-width='2'/>
+        </g>
+  <rect x="0" y="0" width="700" height="900" fill="url(#grain-18)" opacity=".45"/>
+  <text x="44" y="57" fill="#6f5b41" font-family="Georgia,serif" font-size="15" letter-spacing="4">ALYN  /  STUDIO</text>
+  <text x="656" y="57" text-anchor="end" fill="#897c69" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">NO. 18</text>
+  <text x="350" y="824" text-anchor="middle" fill="#332e28" font-family="Georgia,serif" font-size="17" letter-spacing="1">Sand Relaxed Twill Cargo Trousers</text>
+  <text x="350" y="851" text-anchor="middle" fill="#8c6d46" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CRAFTED FOR EVERY DAY</text>
+</svg>

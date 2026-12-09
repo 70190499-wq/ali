@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="900" viewBox="0 0 700 900" role="img" aria-labelledby="title-26 desc-26">
+  <title id="title-26">Full-Grain Calfskin Penny Loafers</title>
+  <desc id="desc-26">Original ALYN studio illustration of Full-Grain Calfskin Penny Loafers.</desc>
+  <defs>
+    <linearGradient id="backdrop-26" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/>
+      <stop offset=".58" stop-color="#eee9e0"/>
+      <stop offset="1" stop-color="#e6dfd3"/>
+    </linearGradient>
+    <linearGradient id="cloth-26" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#765b42"/>
+      <stop offset=".48" stop-color="#765b42"/>
+      <stop offset=".52" stop-color="#765b42"/>
+      <stop offset="1" stop-color="#765b42"/>
+    </linearGradient>
+    <linearGradient id="spot-26" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow-26" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <pattern id="grain-26" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H9 M0 7 H9" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="700" height="900" fill="url(#backdrop-26)"/>
+  <path d="M67 0 H515 Q629 118 629 300 V900 H68 Z" fill="url(#spot-26)" opacity=".52"/>
+  <circle cx="542" cy="180" r="106" fill="#e2b9a2" opacity=".13"/>
+  <path d="M518 0 H700 V900 H590 Q652 605 590 342 Q548 157 518 0 Z" fill="#765b42" opacity=".055"/>
+  <circle cx="108" cy="660" r="128" fill="#e2b9a2" opacity=".065"/>
+  <path d="M64 751 H636" stroke="#d7cdbd" stroke-width="2"/>
+  <path d="M70 754 H630" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+  <ellipse cx="350" cy="739" rx="218" ry="25" fill="#51483e" opacity=".15" filter="url(#shadow-26)"/>
+  <g>
+          <path d="M176 501 Q216 482 263 489 L331 549 L442 577 Q502 593 529 630
+                   L545 660 Q518 691 464 691 L178 691 Q147 676 155 637 Z"
+                fill="url(#cloth-26)" stroke="#fff9ef" stroke-opacity=".7" stroke-width="3"/>
+          <path d="M155 637 Q270 661 390 643 Q474 629 537 644 L546 665
+                   Q520 693 464 693 L178 693 Q145 678 155 637 Z" fill="#ece6d8"/>
+          <path d="M178 615 Q295 634 403 611 Q480 594 521 625" fill="none" stroke="#e2b9a2" stroke-width="8" opacity=".9"/>
+          <path d='M264 508 Q330 559 412 578 L403 603 Q331 588 263 536 Z' fill='#e2b9a2' opacity='.82'/>
+          <path d="M182 648 L500 648" stroke="#cec4b2" stroke-width="2"/>
+        </g>
+  <rect x="0" y="0" width="700" height="900" fill="url(#grain-26)" opacity=".45"/>
+  <text x="44" y="57" fill="#6f5b41" font-family="Georgia,serif" font-size="15" letter-spacing="4">ALYN  /  STUDIO</text>
+  <text x="656" y="57" text-anchor="end" fill="#897c69" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">NO. 26</text>
+  <text x="350" y="824" text-anchor="middle" fill="#332e28" font-family="Georgia,serif" font-size="17" letter-spacing="1">Full-Grain Calfskin Penny Loafers</text>
+  <text x="350" y="851" text-anchor="middle" fill="#8c6d46" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CRAFTED FOR EVERY DAY</text>
+</svg>

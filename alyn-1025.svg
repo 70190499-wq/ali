@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="900" viewBox="0 0 700 900" role="img" aria-labelledby="title-25 desc-25">
+  <title id="title-25">Oud &amp; Cedarwood Extrait 100ml</title>
+  <desc id="desc-25">Original ALYN studio illustration of Oud &amp; Cedarwood Extrait 100ml.</desc>
+  <defs>
+    <linearGradient id="backdrop-25" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/>
+      <stop offset=".58" stop-color="#eee9e0"/>
+      <stop offset="1" stop-color="#e6dfd3"/>
+    </linearGradient>
+    <linearGradient id="cloth-25" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#394253"/>
+      <stop offset=".48" stop-color="#394253"/>
+      <stop offset=".52" stop-color="#394253"/>
+      <stop offset="1" stop-color="#394253"/>
+    </linearGradient>
+    <linearGradient id="spot-25" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow-25" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <pattern id="grain-25" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H9 M0 7 H9" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="700" height="900" fill="url(#backdrop-25)"/>
+  <path d="M67 0 H515 Q629 118 629 300 V900 H68 Z" fill="url(#spot-25)" opacity=".52"/>
+  <circle cx="542" cy="180" r="106" fill="#d6ac57" opacity=".13"/>
+  <path d="M518 0 H700 V900 H590 Q652 605 590 342 Q548 157 518 0 Z" fill="#394253" opacity=".055"/>
+  <circle cx="108" cy="660" r="128" fill="#d6ac57" opacity=".065"/>
+  <path d="M64 751 H636" stroke="#d7cdbd" stroke-width="2"/>
+  <path d="M70 754 H630" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+  <ellipse cx="350" cy="739" rx="218" ry="25" fill="#51483e" opacity=".15" filter="url(#shadow-25)"/>
+  <g>
+          <ellipse cx="350" cy="699" rx="177" ry="24" fill="#6d6150" opacity=".12"/>
+          <path d="M298 239 L402 239 L402 288 L428 315 L448 352 L448 659
+                   Q350 690 252 659 L252 352 L272 315 L298 288 Z"
+                fill="url(#cloth-25)" stroke="#fff9ef" stroke-opacity=".8" stroke-width="4"/>
+          <path d="M310 213 L390 213 L390 251 L310 251 Z" fill="#d6ac57"/>
+          <path d="M320 180 L380 180 L388 214 L312 214 Z" fill="#394253" stroke="#d6ac57" stroke-width="3"/>
+          <path d="M268 373 L432 373 L432 548 L268 548 Z" fill="#d6ac57" opacity=".88"/>
+          <path d="M281 388 L419 388 L419 533 L281 533 Z" fill="#394253"/>
+          <path d="M350 403 L350 522" stroke="#fff7e7" stroke-width="2" opacity=".75"/>
+          <path d="M264 584 L436 584" stroke="#fff7e7" stroke-width="2" opacity=".4"/>
+        </g>
+  <rect x="0" y="0" width="700" height="900" fill="url(#grain-25)" opacity=".45"/>
+  <text x="44" y="57" fill="#6f5b41" font-family="Georgia,serif" font-size="15" letter-spacing="4">ALYN  /  STUDIO</text>
+  <text x="656" y="57" text-anchor="end" fill="#897c69" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">NO. 25</text>
+  <text x="350" y="824" text-anchor="middle" fill="#332e28" font-family="Georgia,serif" font-size="17" letter-spacing="1">Oud &amp; Cedarwood Extrait 100ml</text>
+  <text x="350" y="851" text-anchor="middle" fill="#8c6d46" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CRAFTED FOR EVERY DAY</text>
+</svg>

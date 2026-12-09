@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ALYN store operations dashboard for order fulfillment and payment tracking." />
+  <title>Store Operations | ALYN</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="ALYN storefront">
+      <span class="brand-mark">A</span>
+      <span>ALYN <small>STORE OPERATIONS</small></span>
+    </a>
+    <div class="topbar-actions">
+      <span class="live-indicator">LIVE STORE DATA</span>
+      <a class="store-link" href="/">View storefront ↗</a>
+      <button id="logout-button" class="button button-quiet hidden" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section id="login-section" class="login-layout">
+      <div class="login-copy">
+        <p class="eyebrow">ALYN · OPERATIONS</p>
+        <h1>Your store,<br />in good order.</h1>
+        <p>Sign in to review orders, update fulfillment, and reconcile recorded payments.</p>
+      </div>
+      <form id="login-form" class="login-card">
+        <h2>Admin sign in</h2>
+        <p class="muted">Use the administrator credentials configured for this store.</p>
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" required />
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required />
+        <button class="button button-primary" type="submit">Sign in</button>
+        <p id="login-error" class="message error hidden" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="dashboard-section" class="hidden">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">STORE OVERVIEW</p>
+          <h1>Orders & payments</h1>
+          <p class="muted">A clear view of every order, its fulfillment, and recorded payment status.</p>
+        </div>
+        <button id="refresh-button" class="button button-secondary" type="button">↻ &nbsp;Refresh data</button>
+      </div>
+      <div class="notice">
+        <span class="notice-icon">i</span>
+        Payments are tracked manually here. This dashboard does not collect card details or process transactions.
+      </div>
+
+      <div id="dashboard-error" class="message error hidden" role="alert"></div>
+      <div class="metrics" aria-label="Store metrics">
+        <article class="metric-card"><span>All orders</span><strong id="metric-orders">—</strong><small>Recorded in this store</small></article>
+        <article class="metric-card"><span>Active fulfillment</span><strong id="metric-active">—</strong><small>Not yet delivered or cancelled</small></article>
+        <article class="metric-card"><span>Payments received</span><strong id="metric-paid">—</strong><small>Confirmed as paid</small></article>
+        <article class="metric-card"><span>Payments pending</span><strong id="metric-pending">—</strong><small>Awaiting reconciliation</small></article>
+      </div>
+
+      <section class="orders-card">
+        <div class="orders-heading">
+          <div>
+            <p class="eyebrow">FULFILLMENT & RECONCILIATION</p>
+            <h2>Order register</h2>
+          </div>
+          <div class="table-controls">
+            <input id="order-search" type="search" placeholder="Search order or customer" aria-label="Search orders" />
+            <select id="status-filter" aria-label="Filter by fulfillment status">
+              <option value="All">All order statuses</option>
+              <option>Order Confirmed</option>
+              <option>Dispatched via Courier</option>
+              <option>Out for Delivery</option>
+              <option>Delivered</option>
+              <option>Cancelled</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Order</th><th>Customer</th><th>Items</th><th>Total</th>
+                <th>Payment</th><th>Fulfillment</th><th>Placed</th><th></th>
+              </tr>
+            </thead>
+            <tbody id="orders-table"></tbody>
+          </table>
+        </div>
+        <p id="empty-orders" class="empty-state hidden">No orders match your search.</p>
+      </section>
+      <p class="footer-note">ALYN · Style that defines you.</p>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALYN — Style That Defines You | Men's Fashion & Lifestyle</title>
+  <meta name="description" content="ALYN — Style That Defines You. Contemporary Pakistani traditional tailoring, formal wear, casual essentials, streetwear, footwear, fragrances, and accessories." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <span>ALYN — STYLE THAT DEFINES YOU</span>
+    <span class="sep">|</span>
+    <span>COMPLIMENTARY SHIPPING ON ORDERS OVER PKR 8,500</span>
+    <span class="sep">|</span>
+    <span id="live-clock"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="ALYN Home">
+        <svg class="alyn-mark" width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1.5" y="1.5" width="33" height="33" stroke="#181816" stroke-width="1.5" />
+          <path d="M18 7L27.5 27H23.2L18 15.6L12.8 27H8.5L18 7Z" fill="#181816" />
+          <line x1="12.2" y1="21.5" x2="23.8" y2="21.5" stroke="#8C6D46" stroke-width="1.5" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">ALYN</span>
+          <span class="brand-sub">STYLE THAT DEFINES YOU</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#catalog" data-cat="All">All (54)</a>
+        <a href="#catalog" data-cat="Traditional">Traditional</a>
+        <a href="#catalog" data-cat="Formal">Formal</a>
+        <a href="#catalog" data-cat="Casual & Contemporary">Casual & Contemp.</a>
+        <a href="#catalog" data-cat="Streetwear">Streetwear</a>
+        <a href="#catalog" data-cat="Outerwear, Footwear & Accessories">Outerwear & Acc.</a>
+        <a href="#tracker">Track Order</a>
+      </nav>
+
+      <div class="header-actions">
+        <select id="currency-select" aria-label="Currency">
+          <option value="PKR">PKR (₨)</option>
+          <option value="USD">USD ($)</option>
+          <option value="GBP">GBP (£)</option>
+          <option value="AED">AED (د.إ)</option>
+        </select>
+        <button type="button" id="open-wishlist-btn" class="pill-btn">Wishlist (<span id="wishlist-count">0</span>)</button>
+        <button type="button" id="open-cart-btn" class="primary-btn">Bag (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-editorial">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AUTUMN / WINTER EDITORIAL — LAHORE & KARACHI</p>
+          <h1>Tailored heritage for modern masculinity.</h1>
+          <p class="lead">
+            A considered wardrobe of South Asian occasionwear, precise modern tailoring, and everyday essentials. Discover the collection, find your fit, and enjoy complimentary delivery on orders over PKR 8,500.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#catalog" class="primary-btn">Explore 54 Products</a>
+            <button type="button" id="hero-compare-btn" class="outline-btn">Compare (<span id="compare-count">0</span>)</button>
+          </div>
+        </div>
+        <div class="hero-showcase">
+          <figure class="editorial-card">
+            <img src="assets/photos/alyn-hero-model.jpg" alt="Model wearing a light gray knit top with ivory trousers" fetchpriority="high" />
+            <figcaption>Modern essentials — ALYN casual collection</figcaption>
+          </figure>
+          <div class="mini-lookbook-pair">
+            <figure class="editorial-card compact">
+              <img src="assets/products/catalog/alyn-trd-003.jpg" alt="Espresso wool-blend waistcoat set" />
+              <figcaption>Espresso Wool-Blend Waistcoat</figcaption>
+            </figure>
+            <figure class="editorial-card compact">
+              <img src="assets/products/catalog/alyn-frm-013.jpg" alt="Charcoal tailored Italian wool blazer" />
+              <figcaption>Charcoal Italian Wool Blazer</figcaption>
+            </figure>
+            <figure class="editorial-card compact">
+              <img src="assets/products/catalog/alyn-cas-025.jpg" alt="Olive garment-dyed casual shirt" />
+              <figcaption>Olive Garment-Dyed Shirt</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">THE ALYN COLLECTION — 54 ITEMS</p>
+          <h2>Curated Men's & Lifestyle Collection</h2>
+        </div>
+        <div class="filter-controls">
+          <input type="search" id="search-input" placeholder="Search kurtas, blazers, ouds, sneakers..." aria-label="Search products" />
+          <select id="category-filter" aria-label="Filter by category">
+            <option value="All">All Categories (54)</option>
+            <option value="Traditional">Traditional</option>
+            <option value="Formal">Formal</option>
+            <option value="Casual & Contemporary">Casual & Contemporary</option>
+            <option value="Streetwear">Streetwear</option>
+            <option value="Outerwear, Footwear & Accessories">Outerwear, Footwear & Accessories</option>
+          </select>
+          <select id="sort-filter" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="product-grid" class="product-grid"></div>
+      <p id="catalog-sync-message" class="catalog-sync-message hidden" role="status"></p>
+    </section>
+
+    <section id="tracker" class="panel-band container">
+      <div class="two-col tracker-layout">
+        <div class="surface-box tracker-box">
+          <p class="eyebrow">REAL-TIME FULFILLMENT</p>
+          <h3>Order Status Tracker</h3>
+          <p class="muted">Orders placed here are recorded in the live store system. Enter an order number to view its fulfillment timeline.</p>
+          <form id="track-form" class="inline-form">
+            <input type="text" id="track-input" placeholder="Enter Order ID e.g. ALYN-100421" required />
+            <button type="submit" class="primary-btn">Track Order</button>
+          </form>
+          <div id="track-result" class="status-box">
+            <p class="muted">Sample reference IDs: <strong>ALYN-100421</strong> (Out for Delivery) or <strong>ALYN-100409</strong> (Delivered).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="store-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="footer-brand">ALYN <span>STYLE THAT DEFINES YOU</span></a>
+      <p>Thoughtful design. Considered detail. Made to be worn.</p>
+    </div>
+  </footer>
+
+  <!-- Slide-over Bag & Wishlist Drawer -->
+  <aside id="drawer" class="drawer hidden" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3 id="drawer-title">Shopping Bag</h3>
+        <button type="button" id="close-drawer-btn" class="icon-btn">✕</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+      <div id="drawer-footer" class="drawer-footer"></div>
+    </div>
+  </aside>
+
+  <!-- Checkout & Comparison Modal -->
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Checkout</h3>
+        <button type="button" id="close-modal-btn" class="icon-btn">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

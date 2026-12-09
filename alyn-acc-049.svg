@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="760" viewBox="0 0 600 760" role="img" aria-labelledby="title">
+  <title id="title">ALYN Bergamot &amp; Musk Eau de Parfum</title>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8efcf" stop-opacity=".96"/>
+      <stop offset=".48" stop-color="#dfc98e" stop-opacity=".83"/>
+      <stop offset="1" stop-color="#b99757" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#303330"/>
+      <stop offset="1" stop-color="#171916"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="760" fill="#f3f0e9"/>
+  <circle cx="446" cy="174" r="118" fill="#c2a15d" opacity=".12"/>
+  <ellipse cx="300" cy="641" rx="157" ry="25" fill="#443a2b" opacity=".16" filter="url(#shadow)"/>
+  <path d="M253 201h94v44l30 36v293q-77 29-154 0V281l30-36z" fill="url(#glass)" stroke="#fff9e9" stroke-width="8"/>
+  <path d="M267 174h66v35h-66z" fill="#9b7d43"/>
+  <rect x="258" y="125" width="84" height="51" rx="8" fill="url(#cap)"/>
+  <path d="M273 135h10v32h-10z" fill="#fff" opacity=".18"/>
+  <path d="M250 315h100v164H250z" fill="#efe9d8" opacity=".95"/>
+  <path d="M261 330h78v2h-78zM261 462h78v2h-78z" fill="#9a7a3d" opacity=".68"/>
+  <text x="300" y="376" text-anchor="middle" fill="#51452f" font-family="Georgia,serif" font-size="24" letter-spacing="3">ALYN</text>
+  <text x="300" y="405" text-anchor="middle" fill="#51452f" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">BERGAMOT</text>
+  <text x="300" y="425" text-anchor="middle" fill="#51452f" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">&amp; MUSK</text>
+  <text x="300" y="449" text-anchor="middle" fill="#76694e" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">EAU DE PARFUM</text>
+  <path d="M225 278v275" stroke="#fff" stroke-width="9" opacity=".35"/>
+  <path d="M371 296v244" stroke="#fff" stroke-width="4" opacity=".2"/>
+</svg>

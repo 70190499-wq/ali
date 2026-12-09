@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="lookbook-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f4ec"/>
+      <stop offset="1" stop-color="#e6ded1"/>
+    </linearGradient>
+    <linearGradient id="lookbook-glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".66"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#lookbook-bg)"/>
+  <path d="M0 0 H795 Q1000 300 815 700 H0 Z" fill="url(#lookbook-glow)"/>
+  <circle cx="1020" cy="210" r="220" fill="#dab976" opacity=".13"/>
+  <circle cx="1060" cy="550" r="280" fill="#673449" opacity=".07"/>
+  <path d="M46 64 V636" stroke="#dab976" stroke-width="2" opacity=".8"/>
+  <text x="88" y="113" fill="#806746" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">ALYN  /  THE COLLECTION</text>
+  <text x="88" y="237" fill="#282721" font-family="Georgia,serif" font-size="59">Heritage, redefined.</text>
+  <path d="M88 276 H430" stroke="#dab976" stroke-width="3"/>
+  <text x="88" y="327" fill="#635c51" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">CONSIDERED DESIGN. TIMELESS CRAFT.</text>
+  <text x="88" y="611" fill="#806746" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">LAHORE  ·  KARACHI  ·  EVERYWHERE</text>
+  <image href="../products/alyn-1009.svg" x="676" y="12" width="500" height="648" preserveAspectRatio="xMidYMid meet"/>
+</svg>

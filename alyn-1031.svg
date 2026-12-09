@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="900" viewBox="0 0 700 900" role="img" aria-labelledby="title-31 desc-31">
+  <title id="title-31">Shalimar Raw Silk Ceremonial Kameez — Edition 02</title>
+  <desc id="desc-31">Original ALYN studio illustration of Shalimar Raw Silk Ceremonial Kameez — Edition 02.</desc>
+  <defs>
+    <linearGradient id="backdrop-31" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/>
+      <stop offset=".58" stop-color="#eee9e0"/>
+      <stop offset="1" stop-color="#e6dfd3"/>
+    </linearGradient>
+    <linearGradient id="cloth-31" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#37238d"/>
+      <stop offset=".48" stop-color="#37238d"/>
+      <stop offset=".52" stop-color="#37238d"/>
+      <stop offset="1" stop-color="#37238d"/>
+    </linearGradient>
+    <linearGradient id="spot-31" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow-31" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <pattern id="grain-31" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H9 M0 7 H9" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="700" height="900" fill="url(#backdrop-31)"/>
+  <path d="M67 0 H515 Q629 118 629 300 V900 H68 Z" fill="url(#spot-31)" opacity=".52"/>
+  <circle cx="542" cy="180" r="106" fill="#b3e169" opacity=".13"/>
+  <path d="M518 0 H700 V900 H590 Q652 605 590 342 Q548 157 518 0 Z" fill="#37238d" opacity=".055"/>
+  <circle cx="108" cy="660" r="128" fill="#b3e169" opacity=".065"/>
+  <path d="M64 751 H636" stroke="#d7cdbd" stroke-width="2"/>
+  <path d="M70 754 H630" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+  <ellipse cx="350" cy="739" rx="218" ry="25" fill="#51483e" opacity=".15" filter="url(#shadow-31)"/>
+  <g>
+          <path d="M280 192 L230 210 L182 243 L130 444 L201 476 L234 379 L238 690 Q350 712 462 690 L466 379 L499 476 L570 444 L518 243 L470 210 L420 192 L381 225 L350 256 L319 225 Z" fill="url(#cloth-31)" stroke="#fff9ef" stroke-opacity=".5" stroke-width="2"/>
+          <path d="M319 225 L350 256 L381 225 L367 218 L350 235 L333 218 Z" fill="#b3e169"/>
+          
+              <path d="M337 251 L363 251 L363 412 L337 412 Z" fill="#b3e169" opacity=".72"/>
+              <path d="M345 258 L355 258 L355 404 L345 404 Z" fill="#37238d" opacity=".58"/>
+              <path d="M350 270 L350 397" stroke="#f8f2e7" stroke-width="2" opacity=".8"/>
+              <path d="M276 285 Q350 305 424 285 M270 326 Q350 346 430 326 M264 367 Q350 387 436 367"
+                fill="none" stroke="#b3e169" stroke-width="2" opacity=".65"/>
+            
+              <path d="M242 254 Q350 277 458 254 M226 306 Q350 329 474 306 M211 361 Q350 384 489 361"
+                fill="none" stroke="#b3e169" stroke-width="1.5" opacity=".28"/>
+            
+          <path d="M235 379 L201 476 M465 379 L499 476" fill="none" stroke="#fff8eb" stroke-width="2" opacity=".48"/>
+        </g>
+  <rect x="0" y="0" width="700" height="900" fill="url(#grain-31)" opacity=".45"/>
+  <text x="44" y="57" fill="#6f5b41" font-family="Georgia,serif" font-size="15" letter-spacing="4">ALYN  /  STUDIO</text>
+  <text x="656" y="57" text-anchor="end" fill="#897c69" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">NO. 31</text>
+  <text x="350" y="824" text-anchor="middle" fill="#332e28" font-family="Georgia,serif" font-size="14" letter-spacing="1">Shalimar Raw Silk Ceremonial Kameez — Edition 02</text>
+  <text x="350" y="851" text-anchor="middle" fill="#8c6d46" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CRAFTED FOR EVERY DAY</text>
+</svg>

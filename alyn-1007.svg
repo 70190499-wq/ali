@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="900" viewBox="0 0 700 900" role="img" aria-labelledby="title-7 desc-7">
+  <title id="title-7">Peshawari Latha Crisp Kurta</title>
+  <desc id="desc-7">Original ALYN studio illustration of Peshawari Latha Crisp Kurta.</desc>
+  <defs>
+    <linearGradient id="backdrop-7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/>
+      <stop offset=".58" stop-color="#eee9e0"/>
+      <stop offset="1" stop-color="#e6dfd3"/>
+    </linearGradient>
+    <linearGradient id="cloth-7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9b5137"/>
+      <stop offset=".48" stop-color="#9b5137"/>
+      <stop offset=".52" stop-color="#9b5137"/>
+      <stop offset="1" stop-color="#9b5137"/>
+    </linearGradient>
+    <linearGradient id="spot-7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow-7" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <pattern id="grain-7" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H9 M0 7 H9" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="700" height="900" fill="url(#backdrop-7)"/>
+  <path d="M67 0 H515 Q629 118 629 300 V900 H68 Z" fill="url(#spot-7)" opacity=".52"/>
+  <circle cx="542" cy="180" r="106" fill="#e6c876" opacity=".13"/>
+  <path d="M518 0 H700 V900 H590 Q652 605 590 342 Q548 157 518 0 Z" fill="#9b5137" opacity=".055"/>
+  <circle cx="108" cy="660" r="128" fill="#e6c876" opacity=".065"/>
+  <path d="M64 751 H636" stroke="#d7cdbd" stroke-width="2"/>
+  <path d="M70 754 H630" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+  <ellipse cx="350" cy="739" rx="218" ry="25" fill="#51483e" opacity=".15" filter="url(#shadow-7)"/>
+  <g>
+          <path d="M280 192 L230 210 L182 243 L130 444 L201 476 L234 379 L238 690 Q350 712 462 690 L466 379 L499 476 L570 444 L518 243 L470 210 L420 192 L381 225 L350 256 L319 225 Z" fill="url(#cloth-7)" stroke="#fff9ef" stroke-opacity=".5" stroke-width="2"/>
+          <path d="M319 225 L350 256 L381 225 L367 218 L350 235 L333 218 Z" fill="#e6c876"/>
+          
+              <path d="M338 250 L362 250 L362 405 L338 405 Z" fill="#e6c876" opacity=".7"/>
+              <path d="M350 265 L350 397" stroke="#f8f2e7" stroke-width="2" opacity=".72"/>
+              <path d="M260 648 Q350 660 440 648" fill="none" stroke="#e6c876" stroke-width="2" opacity=".55"/>
+            
+          <path d="M235 379 L201 476 M465 379 L499 476" fill="none" stroke="#fff8eb" stroke-width="2" opacity=".48"/>
+        </g>
+  <rect x="0" y="0" width="700" height="900" fill="url(#grain-7)" opacity=".45"/>
+  <text x="44" y="57" fill="#6f5b41" font-family="Georgia,serif" font-size="15" letter-spacing="4">ALYN  /  STUDIO</text>
+  <text x="656" y="57" text-anchor="end" fill="#897c69" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">NO. 07</text>
+  <text x="350" y="824" text-anchor="middle" fill="#332e28" font-family="Georgia,serif" font-size="17" letter-spacing="1">Peshawari Latha Crisp Kurta</text>
+  <text x="350" y="851" text-anchor="middle" fill="#8c6d46" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CRAFTED FOR EVERY DAY</text>
+</svg>

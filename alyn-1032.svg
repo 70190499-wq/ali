@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="900" viewBox="0 0 700 900" role="img" aria-labelledby="title-32 desc-32">
+  <title id="title-32">Espresso Wool-Blend Waistcoat Set — Edition 02</title>
+  <desc id="desc-32">Original ALYN studio illustration of Espresso Wool-Blend Waistcoat Set — Edition 02.</desc>
+  <defs>
+    <linearGradient id="backdrop-32" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f5ef"/>
+      <stop offset=".58" stop-color="#eee9e0"/>
+      <stop offset="1" stop-color="#e6dfd3"/>
+    </linearGradient>
+    <linearGradient id="cloth-32" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#958e2f"/>
+      <stop offset=".48" stop-color="#958e2f"/>
+      <stop offset=".52" stop-color="#958e2f"/>
+      <stop offset="1" stop-color="#958e2f"/>
+    </linearGradient>
+    <linearGradient id="spot-32" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow-32" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <pattern id="grain-32" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H9 M0 7 H9" stroke="#fff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="700" height="900" fill="url(#backdrop-32)"/>
+  <path d="M67 0 H515 Q629 118 629 300 V900 H68 Z" fill="url(#spot-32)" opacity=".52"/>
+  <circle cx="542" cy="180" r="106" fill="#dbf1b1" opacity=".13"/>
+  <path d="M518 0 H700 V900 H590 Q652 605 590 342 Q548 157 518 0 Z" fill="#958e2f" opacity=".055"/>
+  <circle cx="108" cy="660" r="128" fill="#dbf1b1" opacity=".065"/>
+  <path d="M64 751 H636" stroke="#d7cdbd" stroke-width="2"/>
+  <path d="M70 754 H630" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+  <ellipse cx="350" cy="739" rx="218" ry="25" fill="#51483e" opacity=".15" filter="url(#shadow-32)"/>
+  <g>
+          <path d="M295 206 L245 228 L211 320 L248 363 L258 676
+                   Q350 698 442 676 L452 363 L489 320 L455 228 L405 206
+                   L350 294 Z" fill="url(#cloth-32)" stroke="#fff9ef" stroke-opacity=".55" stroke-width="2"/>
+          <path d="M295 206 L350 294 L405 206 L380 221 L350 272 L320 221 Z" fill="#dbf1b1" opacity=".88"/>
+          <path d="M350 297 L350 656" stroke="#f8f1e4" stroke-width="2" opacity=".8"/>
+          <circle cx="350" cy="370" r="4" fill="#dbf1b1"/>
+          <circle cx="350" cy="419" r="4" fill="#dbf1b1"/>
+          <circle cx="350" cy="468" r="4" fill="#dbf1b1"/>
+          <circle cx="350" cy="517" r="4" fill="#dbf1b1"/>
+          <path d="M279 505 L322 505 M378 505 L421 505" stroke="#dbf1b1" stroke-width="4" opacity=".75"/>
+          
+        </g>
+  <rect x="0" y="0" width="700" height="900" fill="url(#grain-32)" opacity=".45"/>
+  <text x="44" y="57" fill="#6f5b41" font-family="Georgia,serif" font-size="15" letter-spacing="4">ALYN  /  STUDIO</text>
+  <text x="656" y="57" text-anchor="end" fill="#897c69" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">NO. 32</text>
+  <text x="350" y="824" text-anchor="middle" fill="#332e28" font-family="Georgia,serif" font-size="14" letter-spacing="1">Espresso Wool-Blend Waistcoat Set — Edition 02</text>
+  <text x="350" y="851" text-anchor="middle" fill="#8c6d46" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">CRAFTED FOR EVERY DAY</text>
+</svg>
